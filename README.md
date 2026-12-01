@@ -1,7 +1,7 @@
-<h1 align="center">Shahn</h1>
+<h1 align="center">Shifanyaeee</h1>
 
 <p align="center">
-  <em>Backend engineer in Kumamoto, Japan — working toward solution architecture</em>
+  <em>women in stem - system engineering</em>
 </p>
 
 <p align="center">
@@ -16,31 +16,40 @@
 
 ### About
 
-I build the backend of **GX Carbon** — a SaaS platform that aggregates solar equipment data from member companies and registers collective projects into Japan's J-Credit carbon crediting scheme.
+hola 🌸 こんにちは
 
-I came to software from electrical engineering, which is still how I think: start from the physical constraint, then build upward.
+Just a normal woman in STEM who likes technology, keeps up with the news, and writes more than she probably should. Lately I've fallen into philosophy, mostly thanks to too many hours of podcasts.
 
-- Writing Java and Spring Boot against PostgreSQL, DynamoDB and S3
-- Taking a production backend end to end, alone
-- Studying for AWS Solutions Architect Associate and JLPT N2
-- Reading about distributed systems, database internals, and semiconductors
+I studied Electronics and Instrumentation at Universitas Gadjah Mada, and right after graduating I moved to Japan. I'm now a full-time 正社員 at a small company in Kumamoto, on an engineering visa.
+
+I came to software from electrical engineering, and that's still how I think: start from the constraint, then build upward. Where that takes me next, I'm still figuring out.
+
+**Right now I'm:**
+
+- Building a SaaS end to end as the backend engineer, from design through testing
+- Getting curious about how documentation culture works in Japanese tech teams
+- Studying for the AWS Solutions Architect Associate
+- Going for JLPT N2
+- Reading about distributed systems, database internals, carbon reduction, and semiconductors
+- Writing a blog
 
 ### Stack
 
 <p>
   <img src="https://img.shields.io/badge/Java-D6336C?style=flat-square&logo=openjdk&logoColor=FFE5EC&labelColor=3D1A2B" alt="Java" />
   <img src="https://img.shields.io/badge/Spring_Boot-D6336C?style=flat-square&logo=springboot&logoColor=FFE5EC&labelColor=3D1A2B" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Python-D6336C?style=flat-square&logo=python&logoColor=FFE5EC&labelColor=3D1A2B" alt="Python" />
   <img src="https://img.shields.io/badge/PostgreSQL-D6336C?style=flat-square&logo=postgresql&logoColor=FFE5EC&labelColor=3D1A2B" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/DynamoDB-D6336C?style=flat-square&logo=amazondynamodb&logoColor=FFE5EC&labelColor=3D1A2B" alt="DynamoDB" />
-  <img src="https://img.shields.io/badge/AWS-D6336C?style=flat-square&logo=amazonwebservices&logoColor=FFE5EC&labelColor=3D1A2B" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-E8739E?style=flat-square&logo=amazonwebservices&logoColor=FFE5EC&labelColor=3D1A2B" alt="AWS" />
+  <img src="https://img.shields.io/badge/S3-E8739E?style=flat-square&logo=amazons3&logoColor=FFE5EC&labelColor=3D1A2B" alt="S3" />
   <img src="https://img.shields.io/badge/JUnit_5-E8739E?style=flat-square&logo=junit5&logoColor=FFE5EC&labelColor=3D1A2B" alt="JUnit 5" />
-  <img src="https://img.shields.io/badge/Docker-E8739E?style=flat-square&logo=docker&logoColor=FFE5EC&labelColor=3D1A2B" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-E8739E?style=flat-square&logo=git&logoColor=FFE5EC&labelColor=3D1A2B" alt="Git" />
+  <img src="https://img.shields.io/badge/GitLab-E8739E?style=flat-square&logo=gitlab&logoColor=FFE5EC&labelColor=3D1A2B" alt="GitLab" />
 </p>
 
 ### Writing
 
-I write about backend decisions and what they cost — why DynamoDB in one place and PostgreSQL in another, and what I got wrong first.
+I write about what i think here.. sometimes about living, experienced, philosopy, or tech.
 
 → [shifanyaeee.github.io](https://shifanyaeee.github.io/)
 
